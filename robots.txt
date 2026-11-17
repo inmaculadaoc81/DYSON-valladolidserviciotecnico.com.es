@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://valladolidserviciotecnico.com.es/sitemap.xml
+Sitemap: https://www.valladolidserviciotecnico.com.es/sitemap.xml
